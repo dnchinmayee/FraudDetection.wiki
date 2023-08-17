@@ -9,5 +9,6 @@ The increase of online shopping and payments is the cause of financial fraud cas
 
 Basically, the dataset is an imbalance dataset where number of Genuine cases are more than 99% and Fraud cases are nearly 2% of dataset. Have applied SMOTE method for class balancing. Having with balanced and imbalanced properties, the result has compared for both the cases.
 
+![fig 1](https://github.com/dnchinmayee/FraudDetection/assets/51435468/404f7723-8ad3-4403-afc1-62775b849ad1)
 *** Happy Learning ***
 
